@@ -1,0 +1,5 @@
+{
+  "name": "Inventory Demand Prediction AI",
+  "description": "An intelligent application that predicts inventory stockout risks and recommends reorder quantities using advanced AI analysis.",
+  "requestFramePermissions": []
+}
